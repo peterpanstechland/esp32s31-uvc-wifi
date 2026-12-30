@@ -1,0 +1,13 @@
+/build/
+/managed_components/
+/sdkconfig
+/sdkconfig.old
+/dependencies.lock
+.venv/
+__pycache__/
+*.pyc
+*.log
+.env*
+.vscode/
+.idea/
+.DS_Store
