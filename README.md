@@ -13,6 +13,8 @@ Two separate one-minute runs on the development build, with a powered USB hub, a
 | 640 × 360 | 901 / 901 | 15.00 | 3.94 Mbps | 16.5 / 31.9 ms |
 | 1280 × 720 | 900 / 901 | 14.99 | 12.29 Mbps | 47.0 / 71.8 ms |
 
+A longer 15-minute 360p run averaged **14.73 displayed fps**. The desktop displayed 13,261 of 13,501 captured frames. Frame-ready to paint was 17.1 ms median and 35.9 ms p95, with 16 paint intervals longer than 200 ms and a worst interval of **2.65 seconds**. All 180 USB control queries succeeded. Short-run FPS does not guarantee uninterrupted video. There is no verified ESP-NOW or flight test here.
+
 A separate 360p screen-to-camera test measured **197 ms median** and **237 ms p95** across 146 recognized markers. This includes camera capture and buffering, and ends at application paint. The marker period was about 40 ms. It does not include the final panel scanout. JPEG sizes and network conditions vary.
 
 This public extraction keeps the UVC and Wi-Fi paths and replaces internal diagnostics with a small viewer. Measurements above come from the instrumented build. The public source was compiled with ESP-IDF 6.1.1 and its Python framing tests were run. It has not been separately benchmarked on hardware.
